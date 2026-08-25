@@ -3,7 +3,7 @@ select * 'abc';
 
 
 
--- -- architecture review 
+-- -- architecture review
 
 
 CREATE OR REPLACE TABLE db_sales_prod.customer_revenue_summary AS
@@ -46,7 +46,7 @@ LEFT JOIN db_sales_prod.customers c ON o.customer_id = c.customer_id
 LEFT JOIN db_sales_prod.order_items oi ON oi.order_id = o.order_id
 LEFT JOIN db_sales_prod.refunds r ON r.order_id = o.order_id
 WHERE r.refund_id IS NULL
-GROUP BY 1, 2, 3, 4 order by 1,2,3;
+GROUP BY 1, 2, 3, 4;
 
 
 CREATE OR REPLACE VIEW db_sales_prod.v_active_accounts AS
@@ -84,8 +84,6 @@ GROUP BY 1, 2;
 
 
 -- Demo file for quality gate testing
-SELECT customer_id, customer_name   
+SELECT customer_id, customer_name
 FROM billing.customers
-   
-
 ORDER BY customer_id;
