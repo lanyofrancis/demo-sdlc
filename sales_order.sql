@@ -3,7 +3,7 @@ select * 'abc';
 
 
 
--- -- architecture review 
+-- -- architecture review
 
 
 CREATE OR REPLACE TABLE db_sales_prod.customer_revenue_summary AS
